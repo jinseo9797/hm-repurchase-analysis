@@ -1,26 +1,26 @@
 # Python 가상환경과 캐시
-.venv
-venv
-__pycache__
-.pyc
+.venv/
+venv/
+__pycache__/
+*.pyc
 
 # 로컬 환경 설정
 .env
-.env.
-.vscode
+.env.*
+.vscode/
 
-# 원본 및 고객별 데이터
-dataraw
-dataprocessed
+# 원본과 고객별 데이터는 올리지 않음
+data/raw/
+data/processed/*
 
-# 집계 결과만 업로드 허용
-!dataprocessedmonthly_repurchase_30d.csv
-!dataprocessedchannel_repurchase_30d.csv
-!dataprocessedmonthly_channel_repurchase_30d.csv
-!dataprocessedmonthly_channel_activity.csv
+# 집계 결과만 올림
+!data/processed/monthly_repurchase_30d.csv
+!data/processed/channel_repurchase_30d.csv
+!data/processed/monthly_channel_repurchase_30d.csv
+!data/processed/monthly_channel_activity.csv
 
-# 로그 및 임시 파일
-.log
-~$
+# 로그와 임시 파일
+*.log
+~$*
 Thumbs.db
 .DS_Store
