@@ -40,7 +40,7 @@ H&M 공개 구매 기록 약 3,179만 행으로, 처음 구매가 기록된 고�
 
 ## 원본 다시 확인: 2020년 4월 채널 1
 
-월별 결과를 보다가 2020년 4월에 채널 1로 처음 산 고객이 0명인 것을 발견했습니다. 계산 실수인지 확인하려고 원본 거래를 월·채널별로 다시 셌습니다([10번 코드](10_check_channel_activity.py)).
+월별 결과를 보다가 2020년 4월에 채널 1로 처음 산 고객이 0명인 것을 발견했습니다. 계산 실수인지 확인하려고 원본 거래를 월·채널별로 다시 셌습니다([10번 코드](python/10_check_channel_activity.py)).
 
 | 월 | 채널 1 거래 행 | 채널 2 거래 행 |
 |---|---:|---:|
@@ -60,17 +60,17 @@ H&M 공개 구매 기록 약 3,179만 행으로, 처음 구매가 기록된 고�
 
 1. Kaggle에서 `articles.csv`, `customers.csv`, `transactions_train.csv`를 받아 `data/raw/`에 둡니다. 원본은 재배포 조건 때문에 저장소에 올리지 않았습니다.
 2. `pip install -r requirements.txt`로 패키지를 설치합니다.
-3. 아래 파일을 순서대로 실행합니다. 거래 CSV는 10만 행씩 나눠 읽습니다. 08의 그래프 폰트는 Windows용(맑은 고딕)입니다.
+3. `python` 폴더의 파일을 순서대로 실행합니다(예: `python python/01_check_data.py`). 거래 CSV는 10만 행씩 나눠 읽습니다. 08의 그래프 폰트는 Windows용(맑은 고딕)입니다.
 
 | 파일 | 하는 일 |
 |---|---|
-| [01_check_data.py](01_check_data.py) | 원본 CSV의 열과 앞부분 확인 |
-| [02_profile_data.py](02_profile_data.py) | 거래 데이터의 결측, 날짜, 가격 점검 |
-| [03_check_keys.py](03_check_keys.py) | 고객·상품 ID의 결측과 중복 확인 |
-| [04_check_references.py](04_check_references.py) | 거래의 고객·상품 ID가 기준 데이터에 있는지 확인 |
-| [05_first_purchase.py](05_first_purchase.py) | 고객별 첫 구매일 계산 |
-| [06_purchase_rate.py](06_purchase_rate.py) | 30일 재구매 여부와 재구매율 계산 |
-| [07_monthly_cohort.py](07_monthly_cohort.py) | 첫 구매 월별 재구매율 |
-| [08_plot_monthly_cohort.py](08_plot_monthly_cohort.py) | 월별 재구매율 그래프 |
-| [09_channel_repurchase.py](09_channel_repurchase.py) | 첫 구매일 채널별 재구매율 |
-| [10_check_channel_activity.py](10_check_channel_activity.py) | 2020년 3~5월 채널별 거래 수 다시 세기 |
+| [01_check_data.py](python/01_check_data.py) | 원본 CSV의 열과 앞부분 확인 |
+| [02_profile_data.py](python/02_profile_data.py) | 거래 데이터의 결측, 날짜, 가격 점검 |
+| [03_check_keys.py](python/03_check_keys.py) | 고객·상품 ID의 결측과 중복 확인 |
+| [04_check_references.py](python/04_check_references.py) | 거래의 고객·상품 ID가 기준 데이터에 있는지 확인 |
+| [05_first_purchase.py](python/05_first_purchase.py) | 고객별 첫 구매일 계산 |
+| [06_purchase_rate.py](python/06_purchase_rate.py) | 30일 재구매 여부와 재구매율 계산 |
+| [07_monthly_cohort.py](python/07_monthly_cohort.py) | 첫 구매 월별 재구매율 |
+| [08_plot_monthly_cohort.py](python/08_plot_monthly_cohort.py) | 월별 재구매율 그래프 |
+| [09_channel_repurchase.py](python/09_channel_repurchase.py) | 첫 구매일 채널별 재구매율 |
+| [10_check_channel_activity.py](python/10_check_channel_activity.py) | 2020년 3~5월 채널별 거래 수 다시 세기 |
